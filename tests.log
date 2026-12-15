@@ -1,0 +1,17 @@
+test_bad_values (test_project.TestProject.test_bad_values) ... ok
+test_changed_source (test_project.TestProject.test_changed_source) ... ok
+test_csv (test_project.TestProject.test_csv) ... ok
+test_dates (test_project.TestProject.test_dates) ... ok
+test_forecast (test_project.TestProject.test_forecast) ... ok
+test_metric (test_project.TestProject.test_metric) ... ok
+test_misaligned (test_project.TestProject.test_misaligned) ... ok
+test_shares (test_project.TestProject.test_shares) ... ok
+test_totals (test_project.TestProject.test_totals) ... ok
+test_winter (test_project.TestProject.test_winter) ... ok
+test_zero_denominator (test_project.TestProject.test_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.535s
+
+OK
+내장 원문 · 72개월 · 결측 및 합계 오류 0건 · CSV 일치
